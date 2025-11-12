@@ -1,0 +1,137 @@
+/*
+=================================================
+  ESTILOS GLOBALES Y CONTENEDOR PRINCIPAL
+=================================================
+*/
+
+/* Aumenta ligeramente el tamaño de fuente base para mejor lectura */
+body {
+    font-size: 15px; /* Ligeramente más grande que el estándar 14px */
+    font-family: Arial, sans-serif;
+}
+
+/* 🔑 CLAVE: Centrar y Ampliar la Vista Principal */
+section {
+    border: 3px solid rgb(0, 0, 0);
+    margin: 10px auto; /* Centra horizontalmente el contenedor */
+    padding: 20px; /* Aumenta el padding interno */
+    border-radius: 3cap;
+    width: 90%; /* Hace que sea más ancho (casi todo el viewport) */
+    max-width: 900px; /* Limita el ancho en pantallas grandes */
+}
+
+label {
+    margin-top: 5px;
+}
+
+/*
+=================================================
+  TIPOGRAFÍA Y ENCABEZADOS
+=================================================
+*/
+
+h3 {
+    color: white;
+    background-color: rgb(0, 0, 0);
+    padding: 5px; /* Aumenta padding del título */
+    border-radius: 5cap;
+    text-align: center;
+    font-size: 1.2em; /* Mantiene la proporción */
+    font-weight: bold;
+    width: 80%;
+    /* alineación centrada */
+    margin: 0 auto 10px auto; /* Centra y añade margen inferior */
+}
+
+h4 {
+    margin-top: 1px;
+    margin-bottom: 0px;
+    font-style: italic;
+    font-weight: normal;
+    color: seagreen;
+    font-size: 1.1em; /* Mantiene la proporción */
+}
+
+.spanInfo {
+    font-size: 11px; /* Ligeramente más grande */
+    font-style: italic;
+    color: rgb(0, 0, 0);
+}
+
+/*
+=================================================
+  CONTROLES
+=================================================
+*/
+
+button {
+    margin-top: 10px;
+    background-color: rgb(43, 43, 44);
+    color: white;
+    border-radius: 1cap;
+    padding: 8px 12px; /* Aumenta el área del botón */
+    font-size: 1.0em; /* Mantiene la proporción */
+}
+
+input {
+    width: 100px; /* Aumenta un poco el ancho del input si es necesario */
+}
+
+/*
+=================================================
+  TABLAS Y LISTADOS (CLAVE para espaciado)
+=================================================
+*/
+
+table {
+    border-collapse: collapse; /* Asegura que las líneas sean simples */
+    width: 100%; /* La tabla ocupa todo el ancho de la sección */
+}
+
+/* 🔑 CLAVE: Aumenta el espaciado entre ID, Objeto 1, Objeto 2, etc. */
+th,
+td {
+    border: 1px solid black;
+    text-align: center;
+    padding: 8px 15px; /* Aumenta el padding para dar más aire a las celdas */
+    font-size: 1.0em; /* Tamaño de letra normalizado */
+}
+
+/*
+=================================================
+  LAYOUTS ESPECÍFICOS
+=================================================
+*/
+
+#agenda {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+#ficha {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-top: 10px;
+}
+
+#mainForm {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Ocupa todo el ancho disponible en la sección */
+}
+
+.colCurrency {
+    text-align: right;
+    padding-left: 10px;
+}
+
+.colNumber {
+    column-width: 60px; /* Ligeramente más ancho */
+}
+
+.divSalida {
+    display: flex;
+    flex-direction: column;
+}
